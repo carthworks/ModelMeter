@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModelMeter | AI FinOps & Observability</title>
+    <meta name="description" content="Measure every token, every request, every dollar, and every gram of carbon with ModelMeter's AI FinOps platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script>
+        // Check local storage for theme preference immediately to prevent flash
+        if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+            document.documentElement.classList.add('light-mode');
+        }
+    </script>
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">Model<span class="highlight">Meter</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gateway">Unified Gateway</a></li>
+                <li><a href="#benefits">Business ROI</a></li>
+                <li><a href="#target">Who We Serve</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn theme-toggle" aria-label="Toggle Theme">
+                    <span class="icon-light">☀️</span>
+                    <span class="icon-dark">🌙</span>
+                </button>
+                <a href="#contact" class="btn btn-outline">Log In</a>
+                <a href="#demo" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+                <div class="hero-content fade-up">
+                    <div class="badge">The Leading AI FinOps Platform</div>
+                    <h1 class="hero-title">Measure <span class="gradient-text">every token,</span><br>every dollar, every request.</h1>
+                    <p class="hero-subtitle">Stop runaway AI costs. ModelMeter is a provider-agnostic observability platform offering granular cost attribution, dynamic budget-aware routing, and revenue correlation.</p>
+                    <div class="hero-cta">
+                        <a href="#demo" class="btn btn-primary btn-large">Book a Demo</a>
+                        <a href="#features" class="btn btn-outline btn-large">Explore Platform</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-up delay-1">
+                    <div class="glass-container">
+                        <img src="assets/hero_dashboard.png" alt="ModelMeter Dashboard" class="dashboard-img">
+                        <div class="floating-card card-1">
+                            <i class="icon">💰</i>
+                            <div class="card-text">
+                                <span class="card-label">Monthly Savings</span><span class="card-value">+$42,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">The FinOps <span class="highlight">Moat</span></h2>
+                    <p class="section-subtitle">Beyond simple tracing. Connect AI expenditure to business metrics with zero friction.</p>
+                </div>
+                <div class="grid feature-grid">
+                    <div class="glass-card feature-card fade-up delay-1">
+                        <div class="icon-box">🧠</div>
+                        <h3>Zero-Code Telemetry</h3>
+                        <p>eBPF Network Sensors intercept outbound LLM API traffic autonomously.</p>
+                    </div>
+                    <div class="glass-card feature-card fade-up delay-2">
+                        <div class="icon-box">💳</div>
+                        <h3>Spend & Budget Management</h3>
+                        <p>Enforce budgets per team. Get real-time alerts and automatically halt requests.</p>
+                    </div>
+                    <div class="glass-card feature-card fade-up delay-3">
+                        <div class="icon-box">📊</div>
+                        <h3>Advanced Forecasting</h3>
+                        <p>Predict consumption with baseline trend extrapolation and burn-down amortization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gateway Section -->
+        <section class="gateway" id="gateway">
+            <div class="container split-container">
+                <div class="split-content fade-up">
+                    <div class="badge">Universal Model Pluggability</div>
+                    <h2 class="section-title">Cost-Aware <span class="gradient-text">Semantic Routing</span></h2>
+                    <p class="section-description">Our AI Gateway dynamically evaluates prompt complexity and remaining budget.</p>
+                    <ul class="benefit-list">
+                        <li><span class="check">✓</span> <strong>Dynamic Fallback:</strong> Route simple queries to cheaper models.</li>
+                        <li><span class="check">✓</span> <strong>Active Money Saving:</strong> Actively reduces your bills in real-time.</li>
+                        <li><span class="check">✓</span> <strong>Universal Adapter:</strong> Normalized telemetry across top providers.</li>
+                    </ul>
+                </div>
+                <div class="split-visual fade-up delay-1">
+                    <div class="gateway-diagram">
+                        <div class="node central">User Request</div>
+                        <div class="path-line path-1"></div>
+                        <div class="path-line path-2"></div>
+                        <div class="node endpoint cheap glass-card"><span>Cheap Model</span></div>
+                        <div class="node endpoint premium glass-card"><span>Premium Model</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits" id="benefits">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Elevate Your <span class="highlight">Bottom Line</span></h2>
+                    <p class="section-subtitle">Connect AI token spend directly to revenue and track enterprise ESG impact.</p>
+                </div>
+                <div class="grid benefit-grid">
+                    <div class="glass-card benefit-card fade-up delay-1">
+                        <div class="benefit-visual roi-visual">
+                            <div class="chart-bar"><div class="fill f-1"></div></div>
+                            <div class="chart-bar"><div class="fill f-2"></div></div>
+                            <div class="chart-bar"><div class="fill f-3"></div></div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>Business ROI Tracking</h3>
+                            <p>Pass session IDs and track conversion value. Does this AI feature generate more revenue than it costs?</p>
+                        </div>
+                    </div>
+                    <div class="glass-card benefit-card fade-up delay-2">
+                        <div class="benefit-visual esg-visual">
+                            <div class="circle-ring">
+                                <div class="inner-circle"><span>CO₂</span></div>
+                            </div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>ESG & Carbon Footprint</h3>
+                            <p>Calculate estimated energy consumption and carbon emissions for corporate sustainability reporting.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Product Design Dashboard Section -->
+        <section class="design-dashboard" id="design">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Platform <span class="gradient-text">Design</span></h2>
+                    <p class="section-subtitle">A comprehensive breakdown of the core components defining our unified LLM gateway.</p>
+                </div>
+                
+                <div class="dashboard-interface glass-card fade-up delay-1">
+                    <div class="dashboard-sidebar">
+                        <button class="tab-btn active" data-target="tab-overview">1. Product Overview</button>
+                        <button class="tab-btn" data-target="tab-users">2. Target Users</button>
+                        <button class="tab-btn" data-target="tab-features">3. Core Features</button>
+                        <button class="tab-btn" data-target="tab-architecture">4. Data Architecture</button>
+                        <button class="tab-btn" data-target="tab-model">5. Data Model</button>
+                        <button class="tab-btn" data-target="tab-forecasting">6. Forecasting</button>
+                        <button class="tab-btn" data-target="tab-dashboards">7. Dashboard Design</button>
+                        <button class="tab-btn" data-target="tab-alerts">8. Alerts & Automation</button>
+                        <button class="tab-btn" data-target="tab-saas">9. SaaS Architecture</button>
+                    </div>
+                    
+                    <div class="dashboard-content">
+                        <div class="tab-pane active" id="tab-overview">
+                            <h3>Product Overview</h3>
+                            <p>ModelMeter is built to solve runaway costs for companies using AI at scale. Our platform's core purpose is to provide an agnostic AI FinOps and observability layer that stops uncontrolled spending.</p>
+                            <ul class="clean-list">
+                                <li><strong>Problem:</strong> Lack of visibility into AI API usage leading to massive unexpected bills and hard-to-track ROI.</li>
+                                <li><strong>Solution:</strong> A zero-friction telemetry layer that measures every token, correlating it strictly to financial operations without requiring deep code changes.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-users">
+                            <h3>Target Users</h3>
+                            <p>Our platform caters specifically to key stakeholders overseeing the AI ecosystem:</p>
+                            <ul class="clean-list grid-list">
+                                <li><span class="icon">🧑‍💻</span> <strong>AI Platform Teams:</strong> Centralized latency, error rates, and model health.</li>
+                                <li><span class="icon">📈</span> <strong>Engineering Leaders:</strong> VP/Directors tracking system limits and infrastructural efficiency.</li>
+                                <li><span class="icon">💰</span> <strong>Finance Teams:</strong> Chargebacks, accurate cost allocation, and enterprise commit tracking.</li>
+                                <li><span class="icon">🎯</span> <strong>Product Managers:</strong> Engagement stats, feature unit economics, and ROI connectivity.</li>
+                                <li><span class="icon">🏢</span> <strong>CTO / CIO Level:</strong> High-level total AI spend, estimated carbon footprint, and forecasts.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-features">
+                            <h3>Core Features</h3>
+                            <div class="features-grid-small">
+                                <div class="feat-box">
+                                    <h4>AI Usage Monitoring</h4>
+                                    <ul>
+                                        <li>Number of requests per model</li>
+                                        <li>Tokens used per request</li>
+                                        <li>Latency & performance metrics</li>
+                                    </ul>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>Cost Tracking</h4>
+                                    <ul>
+                                        <li>Cost per provider & model</li>
+                                        <li>Cost per team/user/app</li>
+                                    </ul>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>Budget Management</h4>
+                                    <ul>
+                                        <li>Monthly AI budget per team</li>
+                                        <li>Threshold violation alerts</li>
+                                        <li>Cost anomaly detection</li>
+                                    </ul>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>Forecasting Engine</h4>
+                                    <ul>
+                                        <li>Predict next month's cost</li>
+                                        <li>Forecast traffic growth by X%</li>
+                                        <li>Project daily token volume</li>
+                                    </ul>
+                                </div>
+                                <div class="feat-box" style="grid-column: 1 / -1;">
+                                    <h4>Quality Monitoring</h4>
+                                    <ul style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                                        <li>Response quality score</li>
+                                        <li>Hallucination rate</li>
+                                        <li>Toxicity score</li>
+                                        <li>User satisfaction feedback</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="tab-architecture">
+                            <h3>Data Collection Architecture</h3>
+                            <p>ModelMeter utilizes a robust ingestion layer designed to operate entirely transparently to the target AI application:</p>
+                            <ul class="clean-list">
+                                <li><strong>API Gateway / LLM Proxy:</strong> Intercepts requests for active management and fallback routing.</li>
+                                <li><strong>Middleware Logging Layer:</strong> Seamless hooks inside Node.js/Python clients.</li>
+                                <li><strong>Telemetry Pipeline:</strong> Collects OS-level packet drops and usage metrics autonomously.</li>
+                                <li><strong>Event Streaming System:</strong> Utilizes Apache Kafka as a broker for async, low-latency logging without blocking app queries.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-model">
+                            <h3>Data Model Schemas</h3>
+                            <p>Optimized relational and time-series schemas to store critical tracking info:</p>
+                            <div class="code-block">
+                                <code><strong>AI Requests:</strong> id, tenant_id, application_id, session_id, model_id, timestamp, latency_ms</code>
+                                <code><strong>User Activity:</strong> user_id, session_id, conversion_value, feature_used, event_type</code>
+                                <code><strong>Cost Metrics:</strong> cost_id, request_id, calculated_cost, currency, provider_rate</code>
+                                <code><strong>Token Usage:</strong> request_id, prompt_tokens, completion_tokens, stream_bool</code>
+                                <code><strong>Quality Metrics:</strong> score_id, request_id, hallucination_rate, toxicity_score</code>
+                                <code><strong>Feedback Scores:</strong> feedback_id, request_id, user_satisfaction_rating</code>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-forecasting">
+                            <h3>Forecasting Models</h3>
+                            <p>Advanced predictive algorithms power the FinOps engine:</p>
+                            <ul class="clean-list">
+                                <li><strong>Time Series Forecasting:</strong> Predicting seasonal usage patterns (e.g. weekday spikes vs weekend dips).</li>
+                                <li><strong>Regression Models:</strong> Correlating business metrics (like active users) with AI requests.</li>
+                                <li><strong>Trend Extrapolation:</strong> Estimating usage curves using Moving Averages.</li>
+                            </ul>
+                            <div class="formula-box">
+                                <p><strong>Cost Prediction Formula:</strong></p>
+                                <code>Forecasted Cost = (Daily Avg Tokens * Expected Growth Rate) * Model Base Rate</code>
+                                <code>Monthly Requests = (Current MTD Requests / Days Elapsed) * Days in Month</code>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-dashboards">
+                            <h3>Dashboard Design</h3>
+                            <div class="dash-preview-grid">
+                                <div class="dash-mock">
+                                    <h4>Executive Dashboard</h4>
+                                    <ul><li>Total AI spend</li><li>Forecasted cost</li><li>Budget utilization</li></ul>
+                                </div>
+                                <div class="dash-mock">
+                                    <h4>Engineering Dashboard</h4>
+                                    <ul><li>Request latency (P95, P99)</li><li>Model performance</li><li>Error & failure rates</li></ul>
+                                </div>
+                                <div class="dash-mock">
+                                    <h4>Finance Dashboard</h4>
+                                    <ul><li>Cost per department</li><li>Monthly spending trends</li><li>Provider margin comparison</li></ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-alerts">
+                            <h3>Alerts and Automation</h3>
+                            <p>Proactive defensive mechanisms to halt unexpected billing loops:</p>
+                            <ul class="clean-list grid-list">
+                                <li><span class="icon">🚨</span> <strong>Cost Spike Alerts:</strong> Immediate notifications if OpenAI or Anthropic spend leaps unexpectedly within a small time window.</li>
+                                <li><span class="icon">⚠️</span> <strong>Budget Thresholds:</strong> Real-time Slack/Email alerts at 50%, 80%, and 100% capacity.</li>
+                                <li><span class="icon">🕵️</span> <strong>Abnormal Token Usage:</strong> Identifies loops or malicious prompt-injections draining tokens. Automatic hard-capping blocks the request at the gateway.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="tab-saas">
+                            <h3>Multi-Tenant SaaS Architecture</h3>
+                            <p>Built for the modern enterprise, integrating strict compliance and security practices:</p>
+                            <ul class="clean-list">
+                                <li><strong>Tenant Isolation:</strong> Data rows securely partitioned via `tenant_id` using Row Level Security (RLS) in the PostgreSQL warehouse.</li>
+                                <li><strong>Role-Based Access (RBAC):</strong> Tailored UI views limiting FinOps tools to finance managers, and raw log visibility strictly to developers.</li>
+                                <li><strong>Secure Data Separation:</strong> Allows enterprises to drop `prompt_text` at the edge to comply with strict GDPR and HIPAA regulations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Architecture Diagram Section -->
+        <section class="architecture" id="architecture">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">High-Level <span class="gradient-text">Architecture</span></h2>
+                    <p class="section-subtitle">How ModelMeter seamlessly integrates with your existing AI stack.</p>
+                </div>
+                
+                <div class="glass-card diagram-container fade-up delay-1" style="padding: 2rem; overflow-x: auto; text-align: center;">
+                    <div class="mermaid">
+                        graph TD
+                            Client[AI Client / App] -->|Query| Router{Cost-Aware Semantic Router / Gateway}
+                            Router -->|Simple Query: Haiku| CheapProvider[Cheaper AI Provider]
+                            Router -->|Complex Query: GPT-4| ExpensiveProvider[Premium AI Provider]
+
+                            Client -.->|Zero-Code Hook| eBPF[eBPF Network Sensor]
+                            eBPF -.->|Async Telemetry| Ingest[Telemetry Ingestion API]
+
+                            Router -.->|Cost & Routing Logs| Ingest
+
+                            Ingest --> Kafka[Event Stream / Kafka]
+                            Kafka --> StreamProcessor[Stream Processor / Real-Time FinOps]
+
+                            StreamProcessor -->|Raw Logs / Carbon metrics| OLAP[(ClickHouse / Data Warehouse)]
+
+                            OLAP --> Forecast[Forecasting & Burn-Down Engine]
+                            Forecast --> OLAP
+
+                            OLAP --> Backend[ModelMeter Backend API]
+                            Backend --> Dashboard[SaaS Dashboard: FinOps, PM, Eng]
+                            Backend --> Alerting[Alerting / Circuit Breakers]
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience Section -->
+        <section class="audience" id="target">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Built For The <span class="gradient-text">Modern Enterprise</span></h2>
+                </div>
+                <div class="grid audience-grid">
+                    <div class="audience-card fade-up">
+                        <h4>Finance & FinOps</h4>
+                        <p>Track chargebacks, enforce budgets across the organization.</p>
+                    </div>
+                    <div class="audience-card fade-up delay-1">
+                        <h4>Product Managers</h4>
+                        <p>Analyze feature-level unit economics and ROI.</p>
+                    </div>
+                    <div class="audience-card fade-up delay-2">
+                        <h4>Engineering Leaders</h4>
+                        <p>Insights into usage patterns, error rates, and latency.</p>
+                    </div>
+                    <div class="audience-card fade-up delay-3">
+                        <h4>Executive Suite</h4>
+                        <p>Review high-level executive dashboards on AI spend.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Honest Limitations -->
+        <section class="limitations" id="limitations">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Honest <span class="gradient-text">Limitations</span></h2>
+                    <p class="section-subtitle">We believe in ultimate transparency. Here are the current edge cases we are actively working on.</p>
+                </div>
+                <div class="grid limitations-grid">
+                    <div class="glass-card limit-card fade-up">
+                        <div class="icon-box">⏳</div>
+                        <h3>Streaming Token Discrepancies</h3>
+                        <p>Streaming responses hide exact token counts from the network layer. We use localized tokenizers (like <code>tiktoken</code>) as a fallback estimator.</p>
+                    </div>
+                    <div class="glass-card limit-card fade-up delay-1">
+                        <div class="icon-box">🖼️</div>
+                        <h3>Multi-modal Pricing</h3>
+                        <p>Currently, handling cost algorithms for vision and audio models is complex as their pricing models differ drastically from standard text token consumption.</p>
+                    </div>
+                    <div class="glass-card limit-card fade-up delay-2">
+                        <div class="icon-box">⚡</div>
+                        <h3>Gateway Latency</h3>
+                        <p>While our eBPF sensors have zero-latency, using the Cost-Aware Semantic Router adds minor gateway evaluation latency (~10-15ms).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Newsletter Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                    <p class="section-subtitle">Have questions? Want to contribute? We'd love to hear from you.</p>
+                </div>
+                
+                <div class="grid contact-grid">
+                    <div class="contact-info glass-card fade-up">
+                        <h3>Contact Information</h3>
+                        <ul class="contact-links">
+                            <li><a href="mailto:tkarthikeyan@gmail.com">📧 tkarthikeyan@gmail.com</a></li>
+                            <li><a href="https://github.com/ollamadoc" target="_blank">💻 GitHub Repository (@ollamadoc)</a></li>
+                            <li><a href="#" target="_blank">💼 LinkedIn</a></li>
+                        </ul>
+                        
+                        <div class="about-author mt-2">
+                            <h3>About the Author</h3>
+                            <p>Built with ❤️ by developers who believe in privacy-first AI solutions. We're passionate about making powerful AI tools accessible to everyone without compromising data security.</p>
+                            <p>This project is open source and welcomes contributions from the community. Join us in building the future of private, local AI.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="newsletter-box glass-card fade-up delay-1">
+                        <h3>Stay Updated</h3>
+                        <p>Subscribe to our newsletter for updates, tips, and new features.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="your@email.com" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                        <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo-text">Model<span class="highlight">Meter</span></span>
+                <p>The definitive AI FinOps & Observability standard.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#gateway">Unified Gateway</a>
+                    <a href="#limitations">Limitations</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#contact">Contact</a>
+                    <a href="https://github.com/ollamadoc" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ModelMeter. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
