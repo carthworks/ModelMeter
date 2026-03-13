@@ -358,6 +358,15 @@ html.light-mode .code-block { background: #f1f5f9; color: var(--accent); }
 html.light-mode .feat-box, html.light-mode .dashboard-interface { background: rgba(255,255,255,0.5); }
 html.light-mode .grid-list li { background: rgba(255,255,255,0.8); }
 
+/* Dashboard Tables */
+.table-container { overflow-x: auto; background: var(--bg-card); border-radius: 0.5rem; border: 1px solid var(--border-color); }
+.quality-table { width: 100%; border-collapse: collapse; text-align: left; }
+.quality-table th { padding: 1rem; color: var(--primary); border-bottom: 1px solid var(--border-color); background: rgba(0,0,0,0.2); }
+.quality-table td { padding: 1rem; font-size: 0.95rem; color: var(--text-muted); border-bottom: 1px solid rgba(255,255,255,0.05); }
+.quality-table tr:last-child td { border-bottom: none; }
+html.light-mode .quality-table th { background: rgba(255,255,255,0.6); border-bottom-color: rgba(0,0,0,0.1); }
+html.light-mode .quality-table td { border-bottom-color: rgba(0,0,0,0.05); }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--border-color); padding: 4rem 0 2rem; background: rgba(5, 10, 21, 0.8); }
 .footer-container { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; margin-bottom: 3rem; }

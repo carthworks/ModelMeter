@@ -203,6 +203,7 @@
                         <button class="tab-btn" data-target="tab-dashboards">7. Dashboard Design</button>
                         <button class="tab-btn" data-target="tab-alerts">8. Alerts & Automation</button>
                         <button class="tab-btn" data-target="tab-saas">9. SaaS Architecture</button>
+                        <button class="tab-btn" data-target="tab-quality">10. Quality Metrics</button>
                     </div>
 
                     <div class="dashboard-content">
@@ -387,6 +388,94 @@
                                 <li><strong>Secure Data Separation:</strong> Allows enterprises to drop `prompt_text` at
                                     the edge to comply with strict GDPR and HIPAA regulations.</li>
                             </ul>
+                        </div>
+
+                        <div class="tab-pane" id="tab-quality">
+                            <h3>Quality vs. Efficiency Metrics</h3>
+                            <p>To accurately measure value, token count must be evaluated against usefulness. A true FinOps platform measures <strong>Value generated per token</strong>.</p>
+                            
+                            <div class="features-grid-small">
+                                <div class="feat-box">
+                                    <h4>1. Response Quality Score</h4>
+                                    <p>Evaluates Relevance, Accuracy, Completeness, and Clarity.</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Quality = (R + A + C + C) / 4</code>
+                                    </div>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>2. Token Efficiency Metric</h4>
+                                    <p>Measures how efficiently tokens produce output. Lower scores indicate verbosity.</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Efficiency = Quality Score / Total Tokens</code>
+                                    </div>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>3. Satisfaction & Success</h4>
+                                    <p>Tracks actual user feedback and task completion (e.g. thumb ratings).</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Success Rate = Successful / Total Requests</code>
+                                    </div>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>4. Cost per Useful Response</h4>
+                                    <p>Links token cost directly with actual value delivered. Critical for AI cost control.</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Cost/Useful = Total Cost / Successful</code>
+                                    </div>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>5. Hallucination Rate</h4>
+                                    <p>Detects incorrect or fabricated information.</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Rate = Hallucinations / Total Responses</code>
+                                    </div>
+                                </div>
+                                <div class="feat-box">
+                                    <h4>6. Conciseness Ratio</h4>
+                                    <p>Detects unnecessarily long responses.</p>
+                                    <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
+                                        <code>Ratio = Useful Tokens / Total Tokens</code>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h4 style="margin-top: 2.5rem; margin-bottom: 1.5rem; color: var(--text-main); font-size: 1.3rem;">Production Quality Dashboard</h4>
+                            <div class="table-container">
+                                <table class="quality-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Metric</th>
+                                            <th>Purpose</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Quality Score</strong></td>
+                                            <td>Response usefulness</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Token Usage</strong></td>
+                                            <td>Cost driver</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Token Efficiency</strong></td>
+                                            <td>Quality per token</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Satisfaction Rate</strong></td>
+                                            <td>User feedback</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Task Success Rate</strong></td>
+                                            <td>Workflow completion</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Hallucination Rate</strong></td>
+                                            <td>Reliability</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
                     </div>
                 </div>
