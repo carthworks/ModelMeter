@@ -39,15 +39,15 @@
                 <li><a href="#target">Who We Serve</a></li>
                 <!-- <li><a href="#limitations">Limitations</a></li>
                 <li><a href="#contact">Contact</a></li> -->
-                <li> <a href="#design">Dashboard</a></li>
+                <li> <a href="#design">Platform Design</a></li>
             </ul>
             <div class="nav-actions">
                 <button id="theme-toggle" class="btn theme-toggle" aria-label="Toggle Theme">
                     <span class="icon-light">☀️</span>
                     <span class="icon-dark">🌙</span>
                 </button>
-                <a href="#contact" class="btn btn-outline">Log In</a>
-                <a href="#demo" class="btn btn-primary">Get Started</a>
+                <a href="#contact" class="btn btn-outline hidden d-none disabled">Log In</a>
+                <a href="#demo" class="btn btn-primary hidden d-none">Get Started</a>
             </div>
         </div>
     </nav>
@@ -392,8 +392,9 @@
 
                         <div class="tab-pane" id="tab-quality">
                             <h3>Quality vs. Efficiency Metrics</h3>
-                            <p>To accurately measure value, token count must be evaluated against usefulness. A true FinOps platform measures <strong>Value generated per token</strong>.</p>
-                            
+                            <p>To accurately measure value, token count must be evaluated against usefulness. A true
+                                FinOps platform measures <strong>Value generated per token</strong>.</p>
+
                             <div class="features-grid-small">
                                 <div class="feat-box">
                                     <h4>1. Response Quality Score</h4>
@@ -404,7 +405,8 @@
                                 </div>
                                 <div class="feat-box">
                                     <h4>2. Token Efficiency Metric</h4>
-                                    <p>Measures how efficiently tokens produce output. Lower scores indicate verbosity.</p>
+                                    <p>Measures how efficiently tokens produce output. Lower scores indicate verbosity.
+                                    </p>
                                     <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
                                         <code>Efficiency = Quality Score / Total Tokens</code>
                                     </div>
@@ -418,7 +420,8 @@
                                 </div>
                                 <div class="feat-box">
                                     <h4>4. Cost per Useful Response</h4>
-                                    <p>Links token cost directly with actual value delivered. Critical for AI cost control.</p>
+                                    <p>Links token cost directly with actual value delivered. Critical for AI cost
+                                        control.</p>
                                     <div class="formula-box" style="margin-top: 1rem; padding: 1rem;">
                                         <code>Cost/Useful = Total Cost / Successful</code>
                                     </div>
@@ -439,7 +442,9 @@
                                 </div>
                             </div>
 
-                            <h4 style="margin-top: 2.5rem; margin-bottom: 1.5rem; color: var(--text-main); font-size: 1.3rem;">Production Quality Dashboard</h4>
+                            <h4
+                                style="margin-top: 2.5rem; margin-bottom: 1.5rem; color: var(--text-main); font-size: 1.3rem;">
+                                Production Quality Dashboard</h4>
                             <div class="table-container">
                                 <table class="quality-table">
                                     <thead>
