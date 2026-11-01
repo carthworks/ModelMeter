@@ -10,6 +10,18 @@ By offering unmatched granular cost attribution, dynamic budget-aware routing, a
 
 ---
 
+**Problem:** 
+As enterprises scale their generative AI initiatives, they face a severe lack of visibility into AI API usage, which leads to massive unexpected bills, runaway costs, and an inability to track ROI
+. Traditional observability tools fail to solve this because they focus heavily on developer tracing and prompt engineering rather than the true financial impact of AI
+
+**Scope:** 
+Managing these AI expenditures impacts stakeholders across the entire organization. The scope of this challenge includes finance teams needing to track chargebacks and enforce budgets, product managers trying to understand feature-level unit economics, and executives requiring high-level visibility into total AI spend and corporate carbon footprints across multiple LLM providers
+
+**Solution:** 
+ModelMeter is a provider-agnostic AI FinOps and observability platform built to stop uncontrolled spending by measuring every token, request, and dollar
+. It utilizes zero-code eBPF telemetry to passively monitor API traffic with zero application latency or code changes
+. Furthermore, ModelMeter actively saves money in real-time through a "cost-aware" semantic router that dynamically directs simpler queries to cheaper models, allowing organizations to seamlessly connect their AI token spend directly to business revenue
+
 ## 🚀 Key Differentiators (Our Moat)
 
 1. **Zero-Code eBPF Telemetry:** No SDKs or proxies required. Passively intercept outbound LLM API traffic at the OS/Network layer, ensuring zero application latency and zero code changes.
